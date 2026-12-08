@@ -205,4 +205,4 @@ The contract stores only the latest input hashes, classification, summary, and
 evaluation count. It does not verify live API behavior or preserve full
 specifications and history.
 
-GitHub publication has not been completed.
+Public GitHub repository: https://github.com/bbtan0711-max/api-change-impact-checker
