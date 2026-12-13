@@ -286,6 +286,4 @@ deployed contract remains the prior implementation.
 
 Public GitHub repository: https://github.com/bbtan0711-max/api-change-impact-checker
 
-This local rebuild has not been published to GitHub. The published repository
-and the historical deployed contract still contain the prior implementation
-until a separately approved update or deployment.
+The rebuilt source is published in this repository. The historical deployed contract address above still refers to the earlier prompt-classifier implementation; the rebuilt source was separately deployed and tested at the Studionet address documented above.
